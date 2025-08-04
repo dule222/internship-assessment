@@ -1,0 +1,46 @@
+
+
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #f9fafb;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+.mainContent {
+  flex: 1;
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgb(0 0 0 / 0.05);
+}
+
+.logoutContainer {
+  padding: 1.5rem 2rem;
+  border-top: 1px solid #ccc;
+  text-align: center;
+  background: #fff;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.logoutButton {
+  background-color: #dc3545; 
+  border: none;
+  color: #fff;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.375rem;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 4px 6px rgb(0 0 0 / 0.1);
+}
+
+.logoutButton:hover {
+  background-color: #b02a37;
+}
